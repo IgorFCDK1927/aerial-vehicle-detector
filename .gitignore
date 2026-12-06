@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+*.cache
+runs/
+videos/
+*.mp4
+yolo11*.pt
+yolov8*.pt
+weights/clip/
+
+!assets/demo_eval.mp4

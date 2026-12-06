@@ -1,0 +1,6 @@
+path: dataset/yolo_ready
+train: train/images
+val: val/images
+
+names:
+  0: vehicle
